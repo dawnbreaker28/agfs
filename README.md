@@ -1,9 +1,14 @@
-# <img src="./assets/logo-white.png" alt="AGFS Logo" height="40" style="vertical-align: middle;"/>
+# AGFS
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Daily Build](https://github.com/c4pt0r/agfs/actions/workflows/daily-build.yml/badge.svg)](https://github.com/c4pt0r/agfs/actions/workflows/daily-build.yml)
+Aggregated File System is a Plan 9–inspired interface for accessing queues, databases,
+object storage, and other services through file operations. It provides an HTTP API,
+an interactive shell, and a FUSE mount for Linux.
 
-**Aggregated File System (Agent FS)** - Everything is a file, in RESTful APIs. A tribute to Plan9.
+Fork of [c4pt0r/agfs](https://github.com/c4pt0r/agfs). The installer, container image, and build status below refer to the upstream project.
+
+[Quick start](#quick-start) · [Examples](#examples) · [Documentation](#documentation)
+
+[![Upstream daily build](https://github.com/c4pt0r/agfs/actions/workflows/daily-build.yml/badge.svg)](https://github.com/c4pt0r/agfs/actions/workflows/daily-build.yml)
 
 ## Why AGFS?
 
@@ -221,7 +226,12 @@ See [task_loop.py](./agfs-mcp/demos/task_loop.py) for a complete example.
 
 ## Documentation
 
-- [agfs-server](./agfs-server/README.md) - Server configuration and plugin development
-- [agfs-shell](./agfs-shell/README.md) - Interactive shell client
-- [agfs-fuse](./agfs-fuse/README.md) - FUSE filesystem mount (Linux)
+- Server configuration and plugin development. [AGFS server](agfs-server/README.md)
+- Interactive shell commands and scripting. [AGFS shell](agfs-shell/README.md)
+- Mounting AGFS on Linux. [FUSE client](agfs-fuse/README.md)
+- Integrations for MCP clients. [AGFS MCP server](agfs-mcp/README.md)
+- Client libraries. [Go SDK](agfs-sdk/go/README.md) · [Python SDK](agfs-sdk/python/README.md)
 
+## License
+
+[Apache License 2.0](LICENSE)
